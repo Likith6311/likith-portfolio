@@ -1,0 +1,609 @@
+/* =========================================================
+   style.css  -  One stylesheet for the whole website
+   Author : Likith K N
+   Sections:
+     1. Colour themes (Royal Purple + Maroon & Gold) & reset
+     2. Navigation bar
+     3. Hero (top banner) section
+     4. Common section & card styles
+     5. Resume page (timeline, skills, projects)
+     6. Bio-data page (table)
+     7. Contact page (form)
+     8. Footer & back-to-top button
+     9. Animations
+    10. Responsive design (mobile)
+   ========================================================= */
+
+/* ---------- 1. Colour themes & basic reset ---------- */
+/* Theme 1 (default): ROYAL PURPLE
+   All colours are stored in variables, so changing a theme
+   only means changing these few values. */
+:root {
+  --primary: #4c1d95;      /* royal purple (navbar, headings, buttons) */
+  --gradient: #8b5cf6;     /* second colour of the banner gradient */
+  --accent: #f472b6;       /* pink highlight */
+  --soft: #ede9fe;         /* soft background for skill tags */
+  --dark: #0f172a;         /* near black */
+  --text: #334155;         /* body text  */
+  --light: #f5f3ff;        /* page background */
+  --white: #ffffff;
+  --radius: 12px;
+  --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* Theme 2: MAROON & GOLD
+   jQuery adds the class "theme-maroon" to <body> when the
+   theme button is clicked, and these values replace the ones above. */
+body.theme-maroon {
+  --primary: #7f1d1d;      /* maroon */
+  --gradient: #dc2626;     /* red    */
+  --accent: #eab308;       /* gold   */
+  --soft: #fee2e2;         /* light red for skill tags */
+  --light: #fef2f2;        /* page background */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;         /* no sideways scrolling on phones */
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--light);
+  line-height: 1.7;
+  transition: background 0.4s;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;       /* buttons use the same font as the page */
+}
+
+/* ---------- 2. Navigation bar ---------- */
+.navbar {
+  position: sticky;           /* stays at the top while scrolling */
+  top: 0;
+  z-index: 100;
+  background: var(--white);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  transition: background 0.3s;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+}
+
+.nav-links a {
+  display: block;
+  padding: 8px 16px;
+  border-radius: 30px;
+  color: var(--dark);
+  font-weight: 500;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {          /* .active is added by JavaScript */
+  background: var(--primary);
+  color: var(--white);
+}
+
+/* theme switch button in the navbar */
+.theme-btn {
+  margin-left: 12px;
+  padding: 8px 16px;
+  border: 2px solid var(--accent);
+  border-radius: 30px;
+  background: none;
+  color: var(--primary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.theme-btn:hover {
+  background: var(--accent);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+/* hamburger button - only visible on mobile */
+.menu-toggle {
+  display: none;
+  font-size: 1.6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--primary);
+}
+
+/* ---------- 3. Hero (top banner) section ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--primary), var(--gradient));
+  color: var(--white);
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.hero.small {                 /* shorter banner for inner pages */
+  padding: 60px 20px;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--primary);
+  font-size: 3rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 5px solid var(--accent);
+  overflow: hidden;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 6px;
+}
+
+.hero .tagline {
+  font-size: 1.15rem;
+  opacity: 0.9;
+  min-height: 1.8em;          /* keeps space for the typing effect */
+}
+
+.btn {
+  display: inline-block;
+  margin: 24px 8px 0;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: var(--dark);
+}
+
+.btn-outline {
+  border: 2px solid var(--white);
+  color: var(--white);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+}
+
+/* ---------- 4. Common section & card styles ---------- */
+.section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--dark);
+  margin-bottom: 40px;
+}
+
+.section-title::after {       /* small coloured line under titles */
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 10px auto 0;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--white);
+  padding: 28px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card h3 {
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.card .icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* quick stats on home page */
+.stat {
+  text-align: center;
+}
+
+.stat .number {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* ---------- 5. Resume page ---------- */
+.resume-actions {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+main.section > section {      /* space between resume sections */
+  margin-bottom: 50px;
+}
+
+/* timeline used for education */
+.timeline {
+  position: relative;
+  border-left: 4px solid var(--primary);
+  margin-left: 10px;
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.timeline-item::before {      /* the round dot on the line */
+  content: "";
+  position: absolute;
+  left: -44px;
+  top: 30px;
+  width: 18px;
+  height: 18px;
+  background: var(--accent);
+  border: 3px solid var(--white);
+  border-radius: 50%;
+}
+
+.date {
+  display: inline-block;
+  background: var(--light);
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 2px 12px;
+  border-radius: 20px;
+  margin-bottom: 6px;
+}
+
+/* skill tags */
+.skill-group {
+  margin-bottom: 18px;
+}
+
+.skill-group h4 {
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  background: var(--soft);
+  color: var(--primary);
+  padding: 4px 14px;
+  margin: 4px 4px 0 0;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* project details - list is shown/hidden with jQuery */
+.card ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.toggle-btn {
+  margin-top: 12px;
+  background: none;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  padding: 6px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.toggle-btn:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.project-details {
+  display: none;              /* hidden until "View details" is clicked */
+}
+
+/* ---------- 6. Bio-data page ---------- */
+.biodata-card {
+  max-width: 850px;
+  margin: auto;
+}
+
+.biodata-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.biodata-header .avatar {
+  margin: 0;
+  width: 120px;
+  height: 120px;
+  font-size: 2.4rem;
+  background: var(--primary);
+  color: var(--white);
+}
+
+.biodata-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.biodata-table caption {
+  text-align: left;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--white);
+  background: var(--primary);
+  padding: 8px 14px;
+  border-radius: 8px 8px 0 0;
+}
+
+.biodata-table th,
+.biodata-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.biodata-table th {
+  width: 35%;
+  color: var(--dark);
+  background: #f8fafc;
+}
+
+.biodata-table tr:hover td {
+  background: #fefce8;
+}
+
+/* placeholder text for details the student must fill in */
+.fill {
+  color: #b45309;
+  font-style: italic;
+}
+
+.declaration {
+  margin-top: 20px;
+  font-style: italic;
+}
+
+.signature {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  font-weight: 600;
+}
+
+/* ---------- 7. Contact page ---------- */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 30px;
+}
+
+.contact-info p {
+  margin-bottom: 14px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--dark);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.85rem;
+}
+
+.success-msg {
+  display: none;              /* shown by jQuery after submit */
+  background: #dcfce7;
+  color: #166534;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+/* ---------- 8. Footer & back-to-top button ---------- */
+footer {
+  background: var(--dark);
+  color: #cbd5e1;
+  text-align: center;
+  padding: 24px 20px;
+}
+
+footer a {
+  color: var(--accent);
+  margin: 0 8px;
+}
+
+#backToTop {
+  display: none;              /* shown by jQuery after scrolling */
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  background: var(--accent);
+  color: var(--dark);
+  font-size: 1.4rem;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+
+/* ---------- 9. Animations ---------- */
+/* Elements with class "reveal" start invisible and slide up
+   when JavaScript adds the class "show" during scrolling. */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- 10. Responsive design (mobile) ---------- */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    margin-left: 12px;
+  }
+
+  .nav-links {
+    display: none;            /* jQuery slideToggle opens it */
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background: var(--white);
+    padding: 10px 20px;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.08);
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .biodata-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .biodata-table th {
+    width: 45%;
+  }
+}
+
+/* ---------- Print: hide navbar etc. when printing resume / bio-data ---------- */
+@media print {
+  .navbar, footer, #backToTop, .resume-actions, .toggle-btn, .hero {
+    display: none !important;
+  }
+  .project-details, .reveal {
+    display: block !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .card {
+    box-shadow: none;
+  }
+}

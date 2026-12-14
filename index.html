@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Likith K N - Computer Science student, Bangalore Institute of Technology">
+  <title>Home | Likith K N</title>
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Our single stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation bar (same on every page) ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Likith<span>.</span></a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <!-- Theme switch: changes colours using jQuery (see script.js) -->
+        <button id="themeBtn" class="theme-btn">&#127912; Theme</button>
+        <button class="menu-toggle" aria-label="Open menu">&#9776;</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero / banner section ===== -->
+  <header class="hero">
+    <!-- Profile photo (stored in the images folder) -->
+    <div class="avatar"><img src="images/photo.jpg" alt="Photo of Likith K N"></div>
+    <h1>Hi, I'm Likith K N</h1>
+    <!-- The text inside #typing is typed out by JavaScript -->
+    <p class="tagline">I am a <span id="typing"></span>|</p>
+    <a href="resume.html" class="btn btn-accent">View Resume</a>
+    <a href="contact.html" class="btn btn-outline">Contact Me</a>
+  </header>
+
+  <main>
+    <!-- ===== About me ===== -->
+    <section class="section reveal">
+      <h2 class="section-title">About Me</h2>
+      <div class="card">
+        <p>
+          I am a first-year <strong>Computer Science &amp; Engineering</strong> student at
+          <strong>Bangalore Institute of Technology</strong>, Bengaluru (affiliated to VTU).
+          I enjoy building web applications and solving problems with code. I work with
+          Python, Java, C/C++ and JavaScript, and I have built projects using React.js and REST APIs.
+          I regularly practise Data Structures &amp; Algorithms on LeetCode and GeeksForGeeks.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Quick stats ===== -->
+    <section class="section reveal">
+      <h2 class="section-title">At a Glance</h2>
+      <div class="grid">
+        <div class="card stat">
+          <div class="number">8.21</div>
+          <p>Current CGPA</p>
+        </div>
+        <div class="card stat">
+          <div class="number">2+</div>
+          <p>Major Projects</p>
+        </div>
+        <div class="card stat">
+          <div class="number">7</div>
+          <p>Programming Languages</p>
+        </div>
+        <div class="card stat">
+          <div class="number">1</div>
+          <p>Hackathon (Designathon)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== What's on this website ===== -->
+    <section class="section reveal">
+      <h2 class="section-title">Explore</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">&#128196;</div>
+          <h3>Resume</h3>
+          <p>Education, technical skills, projects, hackathons and certifications.</p>
+          <a href="resume.html" class="btn btn-primary">Open</a>
+        </div>
+        <div class="card">
+          <div class="icon">&#128100;</div>
+          <h3>Bio-data</h3>
+          <p>Personal, family and academic details in a formal bio-data format.</p>
+          <a href="biodata.html" class="btn btn-primary">Open</a>
+        </div>
+        <div class="card">
+          <div class="icon">&#9993;</div>
+          <h3>Contact</h3>
+          <p>Get in touch through email, phone, LinkedIn or the contact form.</p>
+          <a href="contact.html" class="btn btn-primary">Open</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <p>
+      <a href="https://github.com/Likith6311" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/likithkn6131" target="_blank">LinkedIn</a> |
+      <a href="mailto:likith6131@gmail.com">Email</a>
+    </p>
+    <p>&copy; <span id="year"></span> Likith K N. All rights reserved.</p>
+  </footer>
+
+  <!-- Back-to-top button (shown by jQuery when you scroll down) -->
+  <button id="backToTop" title="Back to top">&#8593;</button>
+
+  <!-- jQuery library from CDN, then our own script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

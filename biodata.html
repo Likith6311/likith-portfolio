@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Likith K N - Computer Science student, Bangalore Institute of Technology">
+  <title>Bio-data | Likith K N</title>
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Our single stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation bar (same on every page) ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Likith<span>.</span></a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <!-- Theme switch: changes colours using jQuery (see script.js) -->
+        <button id="themeBtn" class="theme-btn">&#127912; Theme</button>
+        <button class="menu-toggle" aria-label="Open menu">&#9776;</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Page banner ===== -->
+  <header class="hero small">
+    <h1>Bio-data</h1>
+    <p class="tagline">Personal &amp; Academic Details</p>
+  </header>
+
+  <main class="section">
+    <div class="resume-actions">
+      <button id="printBtn" class="btn btn-primary">&#128424; Print / Save as PDF</button>
+    </div>
+
+    <div class="card biodata-card reveal">
+
+      <div class="biodata-header">
+        <!-- Passport-style photo for the bio-data -->
+        <div class="avatar"><img src="images/photo.jpg" alt="Photo of Likith K N"></div>
+        <div>
+          <h2>LIKITH K N</h2>
+          <p>B.E. Computer Science &amp; Engineering<br>Bangalore Institute of Technology, Bengaluru</p>
+        </div>
+      </div>
+
+      <!-- Table 1: Personal details -->
+      <table class="biodata-table">
+        <caption>Personal Details</caption>
+        <tr><th>Full Name</th><td>Likith K N</td></tr>
+        <tr><th>Date of Birth</th><td>01-04-2006</td></tr>
+        <tr><th>Gender</th><td>Male</td></tr>
+        <tr><th>Nationality</th><td>Indian</td></tr>
+        <tr><th>Religion</th><td>Hindu</td></tr>
+        <tr><th>Blood Group</th><td>AB+</td></tr>
+        <tr><th>Marital Status</th><td>Single</td></tr>
+        <tr><th>Languages Known</th><td>Kannada, English, Hindi</td></tr>
+        <tr><th>Hobbies</th><td>Reading, Exploring new things</td></tr>
+      </table>
+
+      <!-- Table 2: Family details -->
+      <table class="biodata-table">
+        <caption>Family Details</caption>
+        <tr><th>Father's Name</th><td>Narayan G</td></tr>
+        <tr><th>Father's Occupation</th><td>Employee</td></tr>
+        <tr><th>Mother's Name</th><td>Manjula</td></tr>
+        <tr><th>Mother's Occupation</th><td>Employee</td></tr>
+      </table>
+
+      <!-- Table 3: Contact details -->
+      <table class="biodata-table">
+        <caption>Contact Details</caption>
+        <tr><th>Mobile</th><td>+91 95353 90955</td></tr>
+        <tr><th>Email</th><td><a href="mailto:likith6131@gmail.com">likith6131@gmail.com</a></td></tr>
+        <tr><th>Address</th><td>Bengaluru, Karnataka</td></tr>
+        <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/in/likithkn6131" target="_blank">linkedin.com/in/likithkn6131</a></td></tr>
+        <tr><th>GitHub</th><td><a href="https://github.com/Likith6311" target="_blank">github.com/Likith6311</a></td></tr>
+      </table>
+
+      <!-- Table 4: Educational qualifications -->
+      <table class="biodata-table">
+        <caption>Educational Qualifications</caption>
+        <tr><th>B.E. (CSE) 2024 – 2028</th><td>Bangalore Institute of Technology, VTU – CGPA 8.21 (pursuing)</td></tr>
+        <tr><th>PUC / Intermediate 2022 – 2024</th><td>Jnana Sweekar Public School, Bengaluru – 95%</td></tr>
+        <tr><th>SSLC / Matriculation 2019 – 2022</th><td>Aadarsha English School, Ramanagara – 96%</td></tr>
+      </table>
+
+      <!-- Table 5: Skills & achievements -->
+      <table class="biodata-table">
+        <caption>Skills &amp; Achievements</caption>
+        <tr><th>Technical Skills</th><td>Python, Java, C, C++, JavaScript, HTML, CSS, React.js, Oracle SQL, NumPy, Pandas, Matplotlib, Git</td></tr>
+        <tr><th>Projects</th><td>StockWatch (Stock Watchlist &amp; News Tracker), Prometheum Opus (AI Social Media Platform)</td></tr>
+        <tr><th>Hackathon</th><td>NMIT SparkLab Designathon 2025 – built "Astitva"</td></tr>
+        <tr><th>Certification</th><td>Python for Data Science – Infosys Springboard</td></tr>
+      </table>
+
+      <p class="declaration">
+        <strong>Declaration:</strong> I hereby declare that the information furnished above is true
+        to the best of my knowledge and belief.
+      </p>
+      <div class="signature">
+        <span>Place: Bengaluru<br>Date: 14/12/2026</span>
+        <span>(Likith K N)</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <p>
+      <a href="https://github.com/Likith6311" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/likithkn6131" target="_blank">LinkedIn</a> |
+      <a href="mailto:likith6131@gmail.com">Email</a>
+    </p>
+    <p>&copy; <span id="year"></span> Likith K N. All rights reserved.</p>
+  </footer>
+
+  <!-- Back-to-top button (shown by jQuery when you scroll down) -->
+  <button id="backToTop" title="Back to top">&#8593;</button>
+
+  <!-- jQuery library from CDN, then our own script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

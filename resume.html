@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Likith K N - Computer Science student, Bangalore Institute of Technology">
+  <title>Resume | Likith K N</title>
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Our single stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation bar (same on every page) ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Likith<span>.</span></a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <!-- Theme switch: changes colours using jQuery (see script.js) -->
+        <button id="themeBtn" class="theme-btn">&#127912; Theme</button>
+        <button class="menu-toggle" aria-label="Open menu">&#9776;</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Page banner ===== -->
+  <header class="hero small">
+    <h1>My Resume</h1>
+    <p class="tagline">B.E. Computer Science &amp; Engineering Student</p>
+  </header>
+
+  <main class="section">
+    <div class="resume-actions">
+      <button id="printBtn" class="btn btn-primary">&#128424; Print / Save as PDF</button>
+    </div>
+
+    <!-- ===== Education (timeline) ===== -->
+    <section class="reveal">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item card">
+          <span class="date">Sep 2024 – Aug 2028</span>
+          <h3>Bangalore Institute of Technology, Bengaluru</h3>
+          <p><strong>Bachelor of Engineering – Computer Science &amp; Engineering</strong></p>
+          <p>CGPA: <strong>8.21</strong> | Affiliated to VTU; NBA &amp; NAAC A+ Accredited</p>
+          <p>Relevant Coursework: Data Structures &amp; Algorithms, OOP, DBMS, Operating Systems</p>
+        </div>
+        <div class="timeline-item card">
+          <span class="date">Jun 2022 – May 2024</span>
+          <h3>Jnana Sweekar Public School, Talagattapura, Bengaluru</h3>
+          <p><strong>Intermediate (PUC)</strong> – Percentage: <strong>95%</strong></p>
+          <p>Favourite Subjects: Physics, Chemistry, Maths, Computer Science</p>
+        </div>
+        <div class="timeline-item card">
+          <span class="date">Jun 2019 – May 2022</span>
+          <h3>Aadarsha English School, Byaramangala, Ramanagara</h3>
+          <p><strong>Matriculation (SSLC)</strong> – Percentage: <strong>96%</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Technical skills ===== -->
+    <section class="reveal">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="card">
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C</span>
+          <span class="tag">C++</span><span class="tag">JavaScript</span><span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+        </div>
+        <div class="skill-group">
+          <h4>Frontend Development</h4>
+          <span class="tag">React.js</span>
+        </div>
+        <div class="skill-group">
+          <h4>Data &amp; Visualization</h4>
+          <span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span>
+        </div>
+        <div class="skill-group">
+          <h4>Database</h4>
+          <span class="tag">Oracle SQL</span>
+        </div>
+        <div class="skill-group">
+          <h4>Tools &amp; Platforms</h4>
+          <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects (details open with jQuery) ===== -->
+    <section class="reveal">
+      <h2 class="section-title">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>StockWatch – Stock Watchlist &amp; News Tracker</h3>
+          <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, React.js, REST APIs</p>
+          <ul class="project-details">
+            <li>Developed a stock market web application to monitor stocks through a personalized watchlist.</li>
+            <li>Integrated live stock data and related financial news using external REST APIs.</li>
+            <li>Implemented watchlist management with add/remove functionality and dynamic updates.</li>
+            <li>Designed a clean, responsive and user-friendly interface using React.js, HTML and CSS.</li>
+          </ul>
+          <button class="toggle-btn">View details</button>
+        </article>
+        <article class="card">
+          <h3>Prometheum Opus – AI-Powered Social Media Management Platform</h3>
+          <p><strong>Tech Stack:</strong> Next.js, React.js, TypeScript, Tailwind CSS, PostgreSQL (Neon),
+            Drizzle ORM, Clerk, Inngest, Cloudflare R2</p>
+          <ul class="project-details">
+            <li>Developed an AI-powered platform to streamline social media content creation, management and publishing.</li>
+            <li>Implemented multi-tenant workspaces, project management, content lifecycle management and media processing workflows.</li>
+            <li>Integrated background job processing and ML-based content insights for analytics and performance forecasting.</li>
+          </ul>
+          <button class="toggle-btn">View details</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Hackathons ===== -->
+    <section class="reveal">
+      <h2 class="section-title">Hackathons &amp; Competitions</h2>
+      <div class="card">
+        <h3>NMIT SparkLab Designathon 2025</h3>
+        <p>Participated in a 24-hour Designathon and built <strong>Astitva</strong>, a platform
+          connecting rural artisans directly with buyers, reducing middlemen and increasing profits.</p>
+      </div>
+    </section>
+
+    <!-- ===== Certifications & coding practice ===== -->
+    <section class="reveal">
+      <h2 class="section-title">Certifications &amp; Programming</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">&#127891;</div>
+          <h3>Python for Data Science</h3>
+          <p>Infosys Springboard – successfully completed Data Science with Python.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#128187;</div>
+          <h3>LeetCode <small>(Ongoing)</small></h3>
+          <p>Solving DSA problems on arrays, strings, recursion, trees and dynamic programming.</p>
+        </div>
+        <div class="card">
+          <div class="icon">&#129504;</div>
+          <h3>GeeksForGeeks <small>(Ongoing)</small></h3>
+          <p>Solving DSA problems on arrays, strings, recursion, trees and dynamic programming.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <p>
+      <a href="https://github.com/Likith6311" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/likithkn6131" target="_blank">LinkedIn</a> |
+      <a href="mailto:likith6131@gmail.com">Email</a>
+    </p>
+    <p>&copy; <span id="year"></span> Likith K N. All rights reserved.</p>
+  </footer>
+
+  <!-- Back-to-top button (shown by jQuery when you scroll down) -->
+  <button id="backToTop" title="Back to top">&#8593;</button>
+
+  <!-- jQuery library from CDN, then our own script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
